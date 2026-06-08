@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Terms and Conditions — Qatar Traffic Report</title>
+  <meta name="description" content="Terms and conditions for accessing the Qatar Traffic Report." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --h: "Plus Jakarta Sans", sans-serif;
+      --b: "DM Sans", sans-serif;
+      --qtr-primary: #d42321;
+      --qtr-primary-dark: #a81716;
+      --qtr-primary-soft: #fff0ef;
+      --qtr-text: #111320;
+      --qtr-sub: #5d6477;
+      --qtr-line: #e8dde2;
+      --qtr-bg: #f7f7fa;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background:
+        linear-gradient(180deg, rgba(247,247,250,.90), rgba(247,247,250,.96)),
+        url('assets/images/qtr-traffic-bg.png') center center / cover fixed no-repeat;
+       color: var(--qtr-text); font-family: var(--b); 
+    }
+    .page-shell { min-height: 100vh; padding: 64px 24px; display: flex; justify-content: center; }
+    .terms-card { width: min(900px, 100%); background: #fff; border: 1px solid var(--qtr-line); border-radius: 28px; padding: 48px; box-shadow: 0 24px 70px rgba(15,18,33,.10); }
+    .eyebrow { display: inline-flex; padding: 7px 13px; border-radius: 999px; background: var(--qtr-primary-soft); color: var(--qtr-primary); font-family: var(--h); font-size: 12px; font-weight: 800; text-transform: uppercase; letter-spacing: .08em; margin-bottom: 18px; }
+    h1 { font-family: var(--h); font-size: clamp(34px, 4vw, 52px); line-height: 1.1; margin: 0 0 14px; }
+    .intro { color: var(--qtr-sub); line-height: 1.8; margin: 0 0 30px; max-width: 760px; }
+    h2 { font-family: var(--h); font-size: 20px; margin: 28px 0 10px; }
+    p, li { color: var(--qtr-sub); line-height: 1.8; }
+    ul { padding-left: 22px; margin-top: 8px; }
+    .actions { margin-top: 34px; display: flex; gap: 12px; flex-wrap: wrap; }
+    .btn { display: inline-flex; align-items: center; justify-content: center; min-height: 50px; padding: 0 20px; border-radius: 14px; font-family: var(--h); font-size: 15px; font-weight: 800; text-decoration: none; }
+    .btn-primary { background: var(--qtr-primary); color: #fff; }
+    .btn-primary:hover { background: var(--qtr-primary-dark); }
+    .btn-secondary { background: #fff; color: var(--qtr-primary); border: 1px solid rgba(212,35,33,.22); }
+    .btn-secondary:hover { background: var(--qtr-primary-soft); }
+    @media (max-width: 560px) { .page-shell { padding: 24px 14px; } .terms-card { padding: 28px 20px; } .actions { flex-direction: column; } .btn { width: 100%; } }
+  </style>
+</head>
+<body>
+  <main class="page-shell">
+    <article class="terms-card">
+      <div class="eyebrow">Terms and Conditions</div>
+      <h1>Qatar Traffic Report access terms</h1>
+      <p class="intro">By submitting the request form and downloading the Qatar Traffic Report, you agree to use the report responsibly and only for legitimate professional, research, planning, or business purposes.</p>
+
+      <h2>1. Use of the report</h2>
+      <p>The report is provided for informational purposes. It may include traffic insights, mobility trends, congestion observations, and road network analysis. The content should not be treated as a formal approval, instruction, or legal statement.</p>
+
+      <h2>2. Data and redistribution</h2>
+      <ul>
+        <li>You may use the report internally within your organization for review, planning, or discussion.</li>
+        <li>You should not sell, republish, redistribute, or modify the report without written permission from the report owner.</li>
+        <li>If you reference insights from the report externally, proper attribution and approval may be required.</li>
+      </ul>
+
+      <h2>3. Request information</h2>
+      <p>The submitted form details may be used to manage your request, share access, and follow up regarding the report, full report access, or related traffic data inquiries.</p>
+
+      <h2>4. Accuracy and availability</h2>
+      <p>The report is shared as available at the time of access. While reasonable care may be taken in preparing the content, no guarantee is made that all information is complete, current, or suitable for every use case.</p>
+
+      <h2>5. Acceptance</h2>
+      <p>By checking the acceptance box in the request form, you confirm that you have read and accepted these terms and conditions.</p>
+
+      <div class="actions">
+        <a class="btn btn-primary" href="index.html">Back to request form</a>
+        <a class="btn btn-secondary" href="thank-you.html">Go to download page</a>
+      </div>
+    </article>
+  </main>
+</body>
+</html>
