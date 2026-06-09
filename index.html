@@ -115,12 +115,8 @@
         <input type="hidden" name="access_key" value="1b2ba46c-eeff-48ce-ac63-16761f4490c6" />
         <input type="hidden" name="subject" value="Qatar Report Access Request" />
         <input type="hidden" name="from_name" value="Qatar Traffic Report Website" />
-        <input type="hidden" name="to_email" value="abdulrahmanm@qmic.com" />
         <input type="hidden" name="redirect" id="nextUrl" value="" />
-        <input type="hidden" name="Submitted date/time" id="submittedAt" value="" />
-        <input type="hidden" name="Submitted ISO time" id="submittedIso" value="" />
-        <input type="hidden" name="Source page" id="sourcePage" value="" />
-        <input type="hidden" name="Terms accepted" id="termsAcceptedValue" value="No" />
+        <input type="hidden" name="Client Submitted Information" value="Report access request submitted by the client" />
 
         <div class="form-group">
           <label for="name">User's name</label>
@@ -142,11 +138,13 @@
 
         <div class="terms-group">
           <label class="terms-label" for="terms">
-            <input id="terms" name="Terms and conditions accepted" type="checkbox" value="Accepted" required />
-            <span>I have read and accept the <a href="terms-and-conditions.html" target="_blank" rel="noopener">terms and conditions</a>.</span>
+            <input id="terms" name="Terms and conditions" type="checkbox" value="Accepted" required />
+            <span>I have read and accept the <a href="terms-and-conditions.html" target="_blank" rel="noopener">Report Access and Usage Agreement</a>.</span>
           </label>
           <div class="field-error" id="termsError"></div>
         </div>
+
+        <input type="hidden" name="Submitted date/time" id="submittedAt" value="" />
 
         <button class="btn btn-primary request-submit" type="submit">Submit and continue to download</button>
         </form>
@@ -487,10 +485,7 @@ form.addEventListener('submit', async function(e) {
 
   const now = new Date();
   document.getElementById('submittedAt').value = now.toLocaleString();
-  document.getElementById('submittedIso').value = now.toISOString();
-  document.getElementById('sourcePage').value = window.location.href;
   document.getElementById('nextUrl').value = new URL('thank-you.html', window.location.href).href;
-  document.getElementById('termsAcceptedValue').value = fields.terms.checked ? 'Yes' : 'No';
 
   const formData = new FormData(form);
   formData.set('access_key', '1b2ba46c-eeff-48ce-ac63-16761f4490c6');
